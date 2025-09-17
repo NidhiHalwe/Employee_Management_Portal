@@ -1,0 +1,48 @@
+/* App.css */
+
+/* Root container */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: #f7f9fc;
+  padding: 20px;
+}
+
+/* Main heading override */
+.App h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #3498db, #9b59b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Divider line */
+hr {
+  border: none;
+  border-top: 2px dashed #ddd;
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Empty state text (jab no employees ho) */
+p {
+  color: #555;
+  font-size: 15px;
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.App, form, table {
+  animation: fadeIn 0.4s ease-in-out;
+}
